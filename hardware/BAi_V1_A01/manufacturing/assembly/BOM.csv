@@ -1,0 +1,11 @@
+﻿References,Quantity,Value,Manufacturer,Manufacturer Part Number,Footprint,Assembly operation,Notes
+U1,1,XIAO nRF52840 Sense,Seeed Studio,102010469,BAi:XIAO_nRF52840_Sense_SMT,Module / separate assembly,U1: Unheadered Sense. Install after carrier reflow with assembler-approved low temperature process.
+U2,1,LSM6DSV320XTR,STMicroelectronics,LSM6DSV320XTR,BAi:ST_LSM6DSV320X_LGA14,Carrier / top SMT,U2: LGA-14L. Align pin 1 with dot.
+"C1,C2",2,100n,Murata,GRM155R71C104KA88D,Capacitor_SMD:C_0402_1005Metric,Carrier / top SMT,C1: VDDIO local bypass | C2: VDD local bypass
+C3,1,4.7u,Murata,GRM188R61A475KAAJD,Capacitor_SMD:C_0603_1608Metric,Carrier / top SMT,"C3: 4.7 uF 10 V X5R 10%, local bulk on 3V3_SYS"
+D1,1,PESD5V0S1BB,Nexperia,"PESD5V0S1BB,115",Diode_SMD:D_SOD-523,Carrier / top SMT,D1: Battery connector ESD. Bidirectional TVS across pack input.
+D2,1,TPD1E10B06,Texas Instruments,TPD1E10B06DPYR,Diode_SMD:D_SOD-882,Carrier / top SMT,D2: USB VBUS supplemental ESD shunt at U1 input pad. USB data stays inside U1.
+F1,1,0.35A PPTC,Littelfuse,1206L035YR,Fuse:Fuse_1206_3216Metric,Carrier / top SMT,F1: Resettable protection. Protected battery pack required.
+J1,1,LiPo 1S / JST PH,JST,S2B-PH-SM4-TB(LF)(SN),Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal,Carrier / top SMT,"J1: Pin 1 BAT+, pin 2 BAT-. Check harness polarity."
+"R1,R2",2,4.7k,Yageo,RC0402FR-074K7L,Resistor_SMD:R_0402_1005Metric,Carrier / top SMT,R1: External I2C SDA pull-up | R2: External I2C SCL pull-up
+SW1,1,BAT CONNECT,C&K,PCM12SMTR,BAi:SW_SPDT_PCM12_Edge,Carrier / top SMT,SW1: Pin 2 common; connects to 1 in BAT ON. USB can power board in either state.

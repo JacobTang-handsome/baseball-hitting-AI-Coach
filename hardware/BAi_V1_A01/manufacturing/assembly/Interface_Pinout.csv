@@ -1,0 +1,45 @@
+Reference,Pad,Net,Description
+U1,3,IMU_INT1,D2 / P0.28
+U1,5,IMU_SDA,D4 / SDA / P0.04
+U1,6,IMU_SCL,D5 / SCL / P0.05
+U1,12,3V3_SYS,3.3 V nominal output
+U1,13,GND,Castellated GND
+U1,14,USB_VBUS,VBUS monitoring and ESD branch
+U1,15,SWDIO,Seeed TP5 / SWDIO
+U1,16,SWDCLK,Seeed TP3 / SWDCLK
+U1,17,RESET_N,Seeed TP2 / RESET
+U1,18,GND,Seeed TP1 / GND
+U1,19,BAT_SW,Seeed BAT0 / LiPo positive
+U1,20,GND,Seeed GND0 / LiPo negative
+U2,1,GND,SDO/TA0 low; 7-bit 0x6A
+U2,2,GND,SDx; Mode 1 low
+U2,3,GND,SCx; Mode 1 low
+U2,4,IMU_INT1,INT1 data ready or FIFO watermark
+U2,5,3V3_SYS,VDDIO; C1
+U2,6,GND,GND
+U2,7,GND,GND
+U2,8,3V3_SYS,VDD; C2
+U2,9,NC,INT2 / open
+U2,10,NC,OCS_aux / soldered but open
+U2,11,NC,SDO_aux / soldered but open
+U2,12,3V3_SYS,CS high for I2C mode
+U2,13,IMU_SCL,SCL
+U2,14,IMU_SDA,SDA
+J1,1,BAT_PACK,Protected cell positive
+J1,2,GND,Protected cell negative
+J1,MP,GND,JST metal anchors
+SW1,1,BAT_SW,Module VBAT connection
+SW1,2,BAT_FUSED,Common; fused pack positive
+SW1,3,NC,Open / BAT disconnect
+TP1,1,USB_VBUS,VBUS / top
+TP2,1,BAT_SW,VBAT / bottom
+TP3,1,3V3_SYS,3V3 / top
+TP4,1,GND,GND / top
+TP5,1,IMU_SDA,SDA / top
+TP6,1,IMU_SCL,SCL / top
+TP7,1,IMU_INT1,INT1 / top
+TP8,1,SWDIO,SWDIO / bottom
+TP9,1,SWDCLK,SWCLK / bottom
+TP10,1,RESET_N,RST / bottom
+TP11,1,GND,GND / bottom
+TP12,1,3V3_SYS,VTREF / bottom

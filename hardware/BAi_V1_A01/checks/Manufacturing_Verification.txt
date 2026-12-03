@@ -1,0 +1,5 @@
+Schematic / board pads: 68 named pad links matched.
+Outline: 29.300 x 37.600 mm, 8 joined Gerber edges. Board: 2 layers, 1.60 mm, 2 filled GND planes.
+Fabrication: 7 Gerber layers, 55 PTH drill hits, 4 NPTH drill hits, IPC-D-356 present.
+Assembly: 12 BOM items, 11 carrier placements and matching paste designators, U1 installed separately.
+ERC and DRC: zero violations. No project-level DRC exclusions.

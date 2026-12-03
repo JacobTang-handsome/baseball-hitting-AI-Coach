@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "BAi")(type "KiCad")(uri "${KIPRJMOD}/BAi.kicad_sym")(options "")(descr "BAi V1 module and IMU")))
